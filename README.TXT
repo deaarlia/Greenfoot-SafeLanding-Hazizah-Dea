@@ -1,12 +1,5 @@
-------------------------------------------------------------------------
-This is the project README file. Here, you should describe your project.
-Tell the reader (someone who does not know anything about this project)
-all they need to know. The comments should usually include at least:
-------------------------------------------------------------------------
-
-PROJECT TITLE:
-PURPOSE OF PROJECT:
-VERSION or DATE:
-HOW TO START THIS PROJECT:
-AUTHORS:
-USER INSTRUCTIONS:
+PROJECT TITLE: Safe Landing
+PURPOSE OF PROJECT: Melatih kemampuan pemrograman berorientasi objek melalui tugas pembuatan game.
+Author:
+1. Nur Hazizah Welyazhari (2411522039)
+2. Dea Arlia (2411522016)
