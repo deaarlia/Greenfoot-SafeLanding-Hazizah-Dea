@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Doggy1
+comment1.params=
+comment1.target=Doggy1()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ startRespawn()
+comment3.text=Mulai\ siklus\ respawn\:\ sembunyikan\ &\ pindah\ ke\ kanan,\ tunggu\ 5\ detik
+comment4.params=a
+comment4.target=void\ setAlpha(int)
+comment4.text=Set\ transparansi\ ke\ semua\ frame\ saat\ ini
+numComments=5

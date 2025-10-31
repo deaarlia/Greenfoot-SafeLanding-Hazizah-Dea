@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=Protagonist
+comment1.params=
+comment1.target=void\ act()
+comment2.params=
+comment2.target=void\ updateHud()
+comment3.params=
+comment3.target=void\ flyControl()
+comment4.params=
+comment4.target=void\ movePlane()
+comment5.params=
+comment5.target=void\ shootControl()
+comment6.params=
+comment6.target=boolean\ handleEnemyBulletHits()
+comment6.text=Kembalikan\ true\ jika\ pemain\ MATI\ akibat\ peluru\ musuh\ (agar\ act()\ segera\ return)
+comment7.params=
+comment7.target=boolean\ handleBottomDeath()
+comment7.text=Kembalikan\ true\ jika\ mati\ karena\ menyentuh\ dasar\ world
+comment8.params=w
+comment8.target=void\ dieSafely(greenfoot.World)
+comment8.text=Urutan\ aman\:\ pakai\ world\ untuk\ hud,\ lalu\ hapus\ aktor,\ lalu\ stop
+numComments=9
